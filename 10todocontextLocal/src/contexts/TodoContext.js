@@ -12,11 +12,11 @@ export const TodoContext = createContext({
   addTodo: () => {},
   updatedTodo: () => {},
   deleteTodo: () => {},
-ToggleComplete: () => {},
+toggleComplete: () => {},
 
 });
 
-export const useTodoContext = () => {
+export const useTodo = () => {
   return useContext(TodoContext);
 };
 
